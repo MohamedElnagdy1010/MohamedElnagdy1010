@@ -15,6 +15,10 @@
   <img src="https://img.shields.io/badge/Location-Asyut%2C%20Egypt-333333?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MohamedElnagdy1010&amp;label=Profile%20views&amp;color=2196F3&amp;style=flat-square" alt="Estimated profile views (third-party counter)" />
+</p>
+
 ---
 
 ### 🚀 About Me
