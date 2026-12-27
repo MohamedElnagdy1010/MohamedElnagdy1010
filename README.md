@@ -57,7 +57,7 @@
       <p><b>Role:</b> Flutter developer responsible for end-to-end development of the mobile application.</p>
       <p>A cross-platform mobile app for the Mosque Care Association in Al-Muzahimiyah, Saudi Arabia.</p>
       <p><b>Stack:</b> Flutter · Dart · BLoC/Cubit · REST APIs · Maps</p>
-      <p><a href="https://github.com/MohamedElnagdy1010/mosque_care_app">View source code</a></p>
+      <p><a href="https://github.com/MohamedElnagdy1010/mosque_care_app">View source code</a> · <a href="https://apps.apple.com/sa/app/khadim-%D8%AE%D8%A7%D8%AF%D9%85/id6847317813">App Store</a></p>
     </td>
     <td width="50%">
       <h3>🌐 Association Landing Page</h3>
@@ -67,6 +67,17 @@
     </td>
   </tr>
 </table>
+
+#### Khadem — Official App Store screenshots
+
+<p align="center">
+  <a href="https://apps.apple.com/sa/app/khadim-%D8%AE%D8%A7%D8%AF%D9%85/id6847317813"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/a9/bb/4ea9bb77-e92b-635c-cc9c-53258a9da60a/localhost_51526__U0028iPhone_16_U0029.png/230x511bb.webp" alt="Khadem — Home screen" width="23%" /></a>
+  <a href="https://apps.apple.com/sa/app/khadim-%D8%AE%D8%A7%D8%AF%D9%85/id6847317813"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/fa/ed/a4faed6e-db14-e0dd-c2e9-9121d3bfdeae/localhost_51526__U0028iPhone_16_U0029__U00282_U0029.png/230x511bb.webp" alt="Khadem — Mosque directory" width="23%" /></a>
+  <a href="https://apps.apple.com/sa/app/khadim-%D8%AE%D8%A7%D8%AF%D9%85/id6847317813"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/9c/c9/f89cc9c2-a822-18a1-c8ba-ef8ad1764301/localhost_51526__U0028iPhone_16_U0029__U002818_U0029.png/230x511bb.webp" alt="Khadem — Mosque map" width="23%" /></a>
+  <a href="https://apps.apple.com/sa/app/khadim-%D8%AE%D8%A7%D8%AF%D9%85/id6847317813"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/bd/59/03bd596e-5294-2c49-953c-16c597f4fc6f/localhost_51526__U0028iPhone_16_U0029__U00283_U0029.png/230x511bb.webp" alt="Khadem — Services and needs" width="23%" /></a>
+</p>
+
+<p align="center"><a href="https://apps.apple.com/sa/app/khadim-%D8%AE%D8%A7%D8%AF%D9%85/id6847317813"><img src="https://img.shields.io/badge/Download%20on%20the-App%20Store-000000?style=for-the-badge&logo=apple&logoColor=white" alt="View Khadem on the App Store" /></a></p>
 
 ---
 
