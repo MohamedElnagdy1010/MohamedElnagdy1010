@@ -1,74 +1,126 @@
-<h1 align="center">Mohamed Ayman | Flutter Developer</h1>
-<p align="center"><strong>Cross-platform mobile & web applications · Real-world digital solutions</strong></p>
+<h1 align="center">Hi 👋, I'm Mohamed Ayman</h1>
+<h3 align="center">Flutter Developer | Cross-Platform Mobile App Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Flutter+%26+Dart+Developer;Mobile+%2B+Web+Applications;Clean+Architecture+%7C+Cubit+%7C+REST+APIs" alt="Flutter and Dart developer — mobile and web applications" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Flutter+%26+Dart+Developer;Real-World+Mobile+%26+Web+Projects;Firebase+%7C+Cubit+%7C+REST+APIs;Flutter+Web+%7C+Vercel+Deployment" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-ayman-elnagdy-2a1066243"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mohammedelnagdy0833@gmail.com"><img src="https://img.shields.io/badge/Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-ayman-elnagdy-2a1066243?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:mohammedelnagdy0833@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Asyut%2C%20Egypt-333333?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
-## About me
+---
 
-I'm a Flutter developer focused on building practical mobile and web experiences, from responsive interfaces and application architecture to API integration and release preparation.
+### 🚀 About Me
 
-- BSc in Computer Science — Nahda University, 2024 (Very Good).
-- Hands-on development with Flutter, Dart, Firebase, REST APIs and state management.
-- Continuing professional development through Route Academy.
-- Arabic (native) and English (very good).
+- 🎓 BSc in Computer Science — Nahda University (2024), Grade: Very Good
+- 📱 Junior Flutter Developer building scalable cross-platform mobile apps with **Flutter**, **Dart**, and **Firebase**
+- 🔗 Skilled in REST API integration, real-time apps, and clean architecture
+- 🌐 Experience deploying Flutter Web landing pages on Vercel
+- 🌱 Currently sharpening my skills through **Route Academy**
+- 💬 Ask me about Flutter, Firebase, State Management, and Mobile UI/UX
+- 🌍 Languages: Arabic (Native), English (Very Good)
 
-## Featured real-world projects
+---
 
-### Khadem (خادم) — Mobile Application
+### 🛠️ Tech Stack
 
-**Role:** Flutter developer responsible for the end-to-end development of the mobile application.
+<p align="left">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20API-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/BLoC%20%2F%20Cubit-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="BLoC and Cubit" />
+</p>
 
-A cross-platform app developed for the Mosque Care Association in Al-Muzahimiyah, supporting mosque care services through a dedicated mobile experience.
+---
 
-**Technology:** Flutter · Dart · BLoC/Cubit · REST API integration · Maps
+### 🚀 Professional Projects
 
-[Explore the GitHub repository](https://github.com/MohamedElnagdy1010/mosque_care_app)
+<table>
+  <tr>
+    <td width="50%">
+      <h3>📱 Khadem (خادم)</h3>
+      <p><b>Role:</b> Flutter developer responsible for end-to-end development of the mobile application.</p>
+      <p>A cross-platform mobile app for the Mosque Care Association in Al-Muzahimiyah, Saudi Arabia.</p>
+      <p><b>Stack:</b> Flutter · Dart · BLoC/Cubit · REST APIs · Maps</p>
+      <p><a href="https://github.com/MohamedElnagdy1010/mosque_care_app">View source code</a></p>
+    </td>
+    <td width="50%">
+      <h3>🌐 Association Landing Page</h3>
+      <p><b>Role:</b> Designer and developer responsible for the interactive landing page.</p>
+      <p>A responsive digital gateway for the association's services and online channels, deployed using Vercel.</p>
+      <p><b>Stack:</b> Flutter Web · Dart · Responsive UI · Animation · Vercel</p>
+    </td>
+  </tr>
+</table>
 
-### Mosque Care Association — Interactive Landing Page
+---
 
-**Role:** Designer and developer responsible for the interactive landing page.
+### 📌 Featured Personal Projects
 
-A responsive digital gateway designed to make the association's services and online channels easier to discover and access.
+<table>
+  <tr>
+    <td width="50%">
+      <h4><a href="https://github.com/MohamedElnagdy1010/coffee_shop">☕ Coffee Shop App</a></h4>
+      <p>E-commerce Flutter app with product listing, categories, and a smooth cart system.</p>
+      <p><b>Stack:</b> Flutter</p>
+    </td>
+    <td width="50%">
+      <h4><a href="https://github.com/MohamedElnagdy1010/islamy_app2">🕌 Islamy App</a></h4>
+      <p>Islamic app providing Quran, Azkar, and daily features with clean, structured architecture.</p>
+      <p><b>Stack:</b> Flutter</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4><a href="https://github.com/MohamedElnagdy1010/instagram_app">📷 Instagram Clone</a></h4>
+      <p>Social app with authentication, posts, likes, comments, and real-time updates.</p>
+      <p><b>Stack:</b> Flutter, Firebase</p>
+    </td>
+    <td width="50%">
+      <h4><a href="https://github.com/MohamedElnagdy1010/facebook_app">📘 Facebook Clone</a></h4>
+      <p>Social networking app with posts, feeds, and scalable UI design.</p>
+      <p><b>Stack:</b> Flutter</p>
+    </td>
+  </tr>
+</table>
 
-**Technology:** Flutter Web · Dart · Responsive UI · Animation
+**More projects:** [Hungry](https://github.com/MohamedElnagdy1010/hungry_app) · [Movies App](https://github.com/MohamedElnagdy1010/movies_app) · [Evently](https://github.com/MohamedElnagdy1010/evently_app) · [Todo with Cubit](https://github.com/MohamedElnagdy1010/todo_with_cubit)
 
-## Selected personal projects
+---
 
-| Project | Focus |
-| --- | --- |
-| [Hungry](https://github.com/MohamedElnagdy1010/hungry_app) | Restaurant-themed Flutter application |
-| [Coffee Shop](https://github.com/MohamedElnagdy1010/coffee_shop) | Coffee shop and e-commerce application |
-| [Movies App](https://github.com/MohamedElnagdy1010/movies_app) | Flutter application using REST APIs, Firebase and BLoC |
-| [Islamy](https://github.com/MohamedElnagdy1010/islamy_app2) | Quran, Azkar and daily Islamic features |
-| [Evently](https://github.com/MohamedElnagdy1010/evently_app) | Flutter event application |
-| [Todo with Cubit](https://github.com/MohamedElnagdy1010/todo_with_cubit) | State management with Flutter BLoC |
-
-## Technical toolkit
-
-| Area | Tools & skills |
-| --- | --- |
-| Mobile & web | Flutter, Dart, responsive UI, animation |
-| Architecture | Clean Architecture, BLoC/Cubit, state management |
-| Data | Firebase, REST APIs, Dio, JSON |
-| Developer tools | Git, GitHub |
-| Other languages | C++, Java, Python |
+### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C4?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MohamedElnagdy1010&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohamedElnagdy1010&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
-## Let's connect
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedElnagdy1010&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
 
-I'm interested in Flutter development opportunities and building useful, reliable digital products.
+---
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-ayman-elnagdy-2a1066243) · [Email](mailto:mohammedelnagdy0833@gmail.com)
+### 📫 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-ayman-elnagdy-2a1066243?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a> •
+  <a href="mailto:mohammedelnagdy0833@gmail.com">Email</a>
+</p>
+
+<p align="center">⭐️ Thanks for stopping by — feel free to explore my pinned repos above!</p>
